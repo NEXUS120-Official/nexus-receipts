@@ -1,0 +1,101 @@
+{
+  "block_reference": 337480588,
+  "live_state": {
+    "block_number": 337480588,
+    "collateral_ratio": 1.512274,
+    "collateral_ratio_pct": 151.23,
+    "eth_price_usd": 1471.36090312,
+    "liquidation_engine_paused": false,
+    "oracle_stale": false,
+    "price_source": "oracle",
+    "total_collateral_eth": 8.223973857580988,
+    "total_debt_nxusd": 8001.4808,
+    "vault_paused": false
+  },
+  "overall_verdict": "WARN",
+  "package_hash": "4ee1028028f620912a4754ef692c54cb09eac295f2e4592869b9ef11a8d5cef8",
+  "package_id": "AUD_001",
+  "receipt_index": [
+    {
+      "file": "receipts/live_pillars/constitution/constitution_1797201149_25fbc7faffab.json",
+      "hash": "25fbc7faffab0d5b7654bc34d144f5ecfe68ce0adf715fb37211f11ed3fcd501",
+      "pillar": "SOV_001"
+    },
+    {
+      "file": "receipts/live_pillars/capital_law/CAP_LIVE_RECEIPT_SOV_003_LIVE_CHAIN_20261213T223229Z.json",
+      "hash": "c3ffcfac062fb2af90e422a7ae33401555a1b54197ed4745352acb60ebe536a3",
+      "pillar": "SOV_003"
+    },
+    {
+      "file": "receipts/live_pillars/risk_lattice/RL_LIVE_MASTER_SOV_005_LIVE_CHAIN_20261213T223229Z.json",
+      "hash": "e2d5baaa9ffd12fabb3d6570aadac54ff62203f15a163bfada119e245a6fee26",
+      "pillar": "SOV_005"
+    },
+    {
+      "file": "receipts/live_pillars/PILLAR_RUN_20261213T223229Z.json",
+      "hash": "ab46384f9e626beb646f1587ecbf6a774cff19fda0a5d38b13385d96c6d6c45c",
+      "pillar": "PILLAR_RUN"
+    }
+  ],
+  "sov_001": {
+    "coverage_ratio": 1.512274,
+    "liquidity_buffer": 0.338744,
+    "oracle_stale": false,
+    "receipt_hash": "25fbc7faffab0d5b7654bc34d144f5ecfe68ce0adf715fb37211f11ed3fcd501",
+    "subtype": "PASS",
+    "vault_paused": false,
+    "verdict": "PASS",
+    "violations": []
+  },
+  "sov_003": {
+    "fail_count": {
+      "economic": 0,
+      "structural": 1,
+      "testnet_env": 2,
+      "total": 3
+    },
+    "fail_reasons": {
+      "economic": [],
+      "structural": [
+        "I4_concentration"
+      ],
+      "testnet_env": [
+        "I11_runway_days",
+        "S2_stress_buffer"
+      ]
+    },
+    "mint_throttle": 0.0,
+    "mode": "RECOVERY",
+    "oracle_stale": false,
+    "receipt_hash": "c3ffcfac062fb2af90e422a7ae33401555a1b54197ed4745352acb60ebe536a3",
+    "scenario_id": "SOV_003_LIVE_CHAIN_20261213T223229Z",
+    "vault_paused": false,
+    "verdict": "FAIL"
+  },
+  "sov_005": {
+    "master_hash": "e2d5baaa9ffd12fabb3d6570aadac54ff62203f15a163bfada119e245a6fee26",
+    "run_id": "SOV_005_LIVE_CHAIN_20261213T223229Z",
+    "scenario_count": 3,
+    "scenarios": [
+      {
+        "hash": "a3bd076da9b21905d640aabe51800ccec7930ae392b913c1304eaa85781de9a2",
+        "id": "SOV_005_LIQUIDITY_DRAIN_CASCADE_V1_LIVE",
+        "pass": true
+      },
+      {
+        "hash": "23c237b77d4ae15a3f9af619b142a7a326d087da902c132d5ffaff28bb993b11",
+        "id": "SOV_005_PEG_SHOCK_DEFENSE_V1_LIVE",
+        "pass": true
+      },
+      {
+        "hash": "656d19ecca001e21e5a19c1193e6e3d642e9de9fee9791a5ceced4cdf428a2a9",
+        "id": "SOV_005_CAPITAL_DEPLETION_WATERFALL_V1_LIVE",
+        "pass": true
+      }
+    ],
+    "verdict": "PASS"
+  },
+  "timestamp_utc": "2026-12-13T22:32:29Z",
+  "verdict_rationale": "SOV_003 testnet/structural only — 2 testnet_env, 1 structural",
+  "version": "1.0"
+}
