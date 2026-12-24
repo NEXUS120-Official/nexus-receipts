@@ -1,0 +1,44 @@
+{
+  "chain": {
+    "block_number": 340509756,
+    "collateral_ratio": 1.60302,
+    "eth_price_usd": 1559.65144733,
+    "oracle_stale": false
+  },
+  "master_hash": "7fb15e76d72c1148a5d922d89a6920cf6eae08bc1b727303481b4493e33ae375",
+  "pass": true,
+  "run_id": "SOV_005_LIVE_CHAIN_20261224T081542Z",
+  "scenarios": [
+    {
+      "pass": true,
+      "receipt_hash": "3d59dc3ba41aeb5bddbbd7cf69f5c8cbd05c004fd9519c9b9632cb866b000e73",
+      "scenario_id": "SOV_005_LIQUIDITY_DRAIN_CASCADE_V1_LIVE",
+      "timeline_hash": "5ac2e9359c5abb512f8a21baa2a270e0d92afeb01a0dc92449f74e920df5cac4",
+      "timeline_hash_alg": "sha256"
+    },
+    {
+      "pass": true,
+      "receipt_hash": "2f6b044e70fd053722a9248d236681959337caa7f89db27f409da8f1c8900995",
+      "scenario_id": "SOV_005_PEG_SHOCK_DEFENSE_V1_LIVE",
+      "timeline_hash": "c05360cd18bf009b131f6f4e0e81f9ada8d323928506e1edf0bf56f798bcab0a",
+      "timeline_hash_alg": "sha256"
+    },
+    {
+      "pass": true,
+      "receipt_hash": "715ba11824ac0fbdd11c9c1619b2fe691cb9735e495bc23b70c803cdebc45388",
+      "scenario_id": "SOV_005_CAPITAL_DEPLETION_WATERFALL_V1_LIVE",
+      "timeline_hash": "c51b6a1f70bcb646516b336d64d9bb0dd037d412b71a22a11a6f7f4a647aa4ca",
+      "timeline_hash_alg": "sha256"
+    }
+  ],
+  "source": "LIVE_CHAIN",
+  "suite_id": "SOV_005_FULL_5Y_STRESS_LATTICE_V1",
+  "system_fingerprint": {
+    "cwd": "/home/runner/work/nexus-120-engine/nexus-120-engine",
+    "fingerprint_hash": "e28aa53fabb38859a6dd00eb0204546f1c5007a3e2f8d7345542b1080031a37c",
+    "git_head": "37152fdc64e6cb4901cc09f48cfe33ce9c03b28a",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "python": "3.12.16"
+  },
+  "timestamp_utc": "2026-12-24T08:15:42Z"
+}
